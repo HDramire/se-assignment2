@@ -1,0 +1,1 @@
+What I learned: Agile velocity is the average of fully-completed story points per iteration. Burndown charts show progress vs ideal and highlight whether the team is ahead/behind. To improve trajectory: reduce scope, swarm on high-value stories, split large stories.
